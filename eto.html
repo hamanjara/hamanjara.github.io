@@ -8,6 +8,7 @@
 <meta property="og:title" content="干支・飾り物・置物｜濱平窯（はまんじゃらがま）">
 <meta property="og:description" content="濱平窯の干支・飾り物・置物の写真です。熊本県天草市の小さな窯元です。">
 <meta property="og:type" content="website">
+<meta name="google-site-verification" content="FM2w0IhY4NESVu5Zv6VxRDMfA4gynpynvP8J1gOac1A">
 <meta property="og:image" content="https://hamanjara.github.io/images/sara_aoihana.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/favicon.png">
@@ -26,6 +27,12 @@ a{color:#4B6B46}a:hover{color:#23343B}
 .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:calc((100cqw - 12px) / 2);gap:12px}
 .m-t{grid-row:auto}
 .m-mb{grid-column:span 2;grid-row:span 2}
+}
+@media (max-width:700px){
+.hero{position:relative}
+.hero-chara{position:absolute;right:20px;top:60px;height:104px!important;margin:0!important}
+.hero-chara.low{top:112px;right:12px;height:88px!important}
+.h1-2{font-size:min(32px,8vw)!important}.h1-2 span{display:block}
 }
 </style>
 </head>
@@ -47,14 +54,14 @@ a{color:#4B6B46}a:hover{color:#23343B}
 </header>
 
 <section style="background: #5D8257; color: #FFFFFF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 24px 24px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
+<div class="hero" style="max-width: 1240px; margin: 0 auto; padding: 24px 24px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
 <div style="flex: 1 1 420px; min-width: 0">
 <a href="index.html#utsuwa" style="display: inline-block; font-size: 15px; padding: 10px 0; color: #FFFFFF">← 器のいろいろに戻る</a>
 <p style="margin: 16px 0 0; font-size: 13px; letter-spacing: 0.2em; color: #E3ECDD">Our Pottery</p>
-<h1 style="margin: 0 0 12px; font-family: 'Yomogi', cursive; font-size: clamp(36px, 4.6vw, 52px); font-weight: 700; line-height: 1.4">干支・飾り物・置物</h1>
+<h1 class="h1-2" style="margin: 0 0 12px; font-family: 'Yomogi', cursive; font-size: clamp(36px, 4.6vw, 52px); font-weight: 700; line-height: 1.4"><span>干支・</span><span>飾り物・置物</span></h1>
 <p style="margin: 0; max-width: 560px">ひな人形や兜、こいのぼり、干支の置物、フクロウなど。季節の飾りとしてもどうぞ。</p>
 </div>
-<img loading="lazy" src="images/kappa_tatsu.png" alt="" aria-hidden="true" style="height: 220px; width: auto; display: block; align-self: flex-end; margin: 0 0 -46px auto">
+<img loading="lazy" src="images/kappa_tatsu.png" alt="" aria-hidden="true" class="hero-chara low" style="height: 220px; width: auto; display: block; align-self: flex-end; margin: 0 0 -46px auto">
 </div>
 </section>
 <svg aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 24px"><path d="M0 0 L1440 0 L1440 30 C 1200 60, 960 0, 720 30 S 240 60, 0 30 Z" fill="#5D8257"></path></svg>
